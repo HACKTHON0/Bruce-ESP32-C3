@@ -95,6 +95,8 @@ Extra watch-style firmware for the same device — flash at offset **0x0** like 
 |---|---|
 | [`BrucOled-beta.bin`](BrucOled-beta.bin) | Bruce firmware (1.17 style) for ESP32-C3 with SSD1306 OLED |
 
+Note: flippwacth-beta.bin was removed from the v1.17-esp32c3 release on Dec 2, 2026; only BrucOled-beta.bin remains.
+
 ---
 
 Based on official [Bruce](https://github.com/pr3y/Bruce) by pr3y.
