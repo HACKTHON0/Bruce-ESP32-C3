@@ -1,7 +1,11 @@
 $$\color{red}\text{This program is still in beta stage.}$$
-$$\color{red}\text{Chương trình này vẫn đang ở giai đoạn beta.}$$
 $$\color{red}\text{Due to some problems in the firmware, there is an auto restart problem.}$$
+
+$$\color{red}\text{Chương trình này vẫn đang ở giai đoạn beta.}$$
 $$\color{red}\text{Do firmware có một số vấn đề nên có hiện tượng tự khởi động lại.}$$
+
+$$\color{red}\text{Эта программа всё ещё находится на стадии бета-тестирования.}$$
+$$\color{red}\text{Из-за некоторых проблем в прошивке возникает проблема автоматической перезагрузки.}$$
 <p align="center"><small>By using this firmware, you can get the feel of Bruce, and the biggest update is coming in the future.</small></p>
 <p align="center"><small>Sử dụng firmware này, bạn có thể cảm nhận được Bruce, và bản cập nhật lớn nhất sẽ đến trong tương lai.</small></p>
 <p align="center">Code by: Enzo DIY, Hackthon, Razer DIY</p>
