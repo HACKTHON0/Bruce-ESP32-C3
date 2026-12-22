@@ -38,12 +38,12 @@ Demo video of Bruce running on ESP32-C3 with a 0.96" OLED, posted by Imran Hasan
 
 ## Features
 
-- **WiFi** — Scan, Beacon Spam
-- **BLE** — Scan, Spam
-- **RF (CC1101)** — Scan/Copy, Send, Jammer, Identifier, Tesla Charge Port, Spectrum
-- **IR** — TV-B-Gone (EU/NA), Spammer, Universal Remote
-- **Others** — Buzzer
-- **Config** — Display & UI, System Config, About
+- WiFi
+- Bluetooth
+- RF
+- IR
+- Other
+- Config
 
 ## Boot Animations
 
