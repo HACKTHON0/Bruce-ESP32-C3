@@ -67,10 +67,7 @@ Demo video of Bruce running on ESP32-C3 with a 0.96" OLED, posted by Imran Hasan
 ![Wiring diagram](images/wiring-diagram.webp)
 ![Wiring diagram](images/wiring-diagram.jpg)
 
-**Next update:** In the next update, NRF24 will also be included.
-Trong bản cập nhật tiếp theo, NRF24 cũng sẽ có.
 
-![NRF24 next update wiring](images/nrf24-next-update.jpg)
 
 ## Controls
 
