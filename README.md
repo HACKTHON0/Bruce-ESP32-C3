@@ -18,6 +18,11 @@ $$\color{red}\text{Из-за некоторых проблем в прошивк
   <a href="https://github.com/umtan234/Bruce-ESP32-C3/releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge&logo=github" alt="Download Latest Release"></a>
 </p>
 
+<p align="center">
+  <a href="https://shrill-surf-970c.kashfiimran0.workers.dev/"><img src="images/bruce-logo.png" alt="Hackthon-DIY Flasher" width="24" height="24"></a>
+  <a href="https://shrill-surf-970c.kashfiimran0.workers.dev/">Hackthon-DIY Flasher</a>
+</p>
+
 <h1 align="center">Bruce — ESP32-C3</h1>
 
 <p align="center">
