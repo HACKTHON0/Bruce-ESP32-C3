@@ -51,9 +51,7 @@ Demo video of Bruce running on ESP32-C3 with a 0.96" OLED, posted by Imran Hasan
 
 ![Bruce shark boot animation](images/bruce-shark-animation.gif)
 
-**Flipper Zero animations:**
 
-![Flipper dolphin Sleep animation](images/flipper-anim-sleep.gif)
 
 ## Hardware
 
