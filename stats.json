@@ -1,21 +1,21 @@
 {
   "stars": 23,
   "forks": 2,
-  "total_downloads": 99,
-  "updated_at": "2026-12-27T06:24:05Z",
+  "total_downloads": 101,
+  "updated_at": "2026-12-27T06:41:55Z",
   "releases": [
     {
       "name": "Bruce ESP32-C3 v1.17",
       "tag_name": "v1.17-esp32c3",
       "published_at": "2026-11-20T06:38:22Z",
       "prerelease": false,
-      "body": "Bruce firmware (1.17 style) for ESP32-C3 with SSD1306 128x64 OLED.\n\nFlash `BrucOled-beta.bin` at offset 0x0:\nnrflash write --chip esp32c3 '0x0000:BrucOled-beta.bin' --verify\n\nAssets:\n- BrucOled-beta.bin — Final Bruce build (flash at 0x0)\n- flippwacth-beta.bin — Pocket Puter Flipper v3 (flash at 0x0)\n\nBased on official Bruce: https://github.com/pr3y/Bruce\nPorted by HACKTHON (IMRAN)\nCode by : Enzo DIY and Hackthon\nCredit: [DevEclipse1](https://github.com/DevEclipse1)",
+      "body": "Bruce firmware (1.17 style) for ESP32-C3 with SSD1306 128x64 OLED.\n\nFlash `BrucOled-beta.bin` at offset 0x0:\nnrflash write --chip esp32c3 '0x0000:BrucOled-beta.bin' --verify\n\nAssets:\n- BrucOled-beta.bin — Final Bruce build (flash at 0x0)\n- flippwacth-beta.bin — Pocket Puter Flipper v3 (flash at 0x0)\n\nv2: exact Bruce boot timing, WiFi AP/Atks/Channel Analyzer, BLE iBeacon, RF Config, IR Jammer, Buzzer Piano/Music, Config Display/Audio/System/Power.\n\n**Update:** flippwacth updated to Flipper v3 — real Pocket Puter 0.0.6 source base, 5 Flipper dolphin boot animations, RF/WiFi/BT/IR/Spectrum, flash at 0x0.\n\nBased on official Bruce: https://github.com/pr3y/Bruce\nPorted by HACKTHON (IMRAN)\nCode by : Enzo DIY and Hackthon\nCredit: [DevEclipse1](https://github.com/DevEclipse1)",
       "assets": [
         {
           "name": "BrucOled-beta.bin",
           "id": 777756966,
           "size": 1896784,
-          "download_count": 99,
+          "download_count": 101,
           "digest": "sha256:b48eeb2706d3f6d1531f6e367a96bb7f61d5817c691efe4f34cbac4bb0595a7f"
         }
       ]
