@@ -1,8 +1,8 @@
 {
   "stars": 24,
   "forks": 2,
-  "total_downloads": 112,
-  "updated_at": "2026-12-29T13:21:37Z",
+  "total_downloads": 115,
+  "updated_at": "2026-12-29T20:55:21Z",
   "releases": [
     {
       "name": "Bruce ESP32-C3 v1.17",
@@ -15,7 +15,7 @@
           "name": "BrucOled-beta.bin",
           "id": 777756966,
           "size": 1896784,
-          "download_count": 112,
+          "download_count": 115,
           "digest": "sha256:b48eeb2706d3f6d1531f6e367a96bb7f61d5817c691efe4f34cbac4bb0595a7f"
         }
       ]
