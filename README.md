@@ -62,10 +62,6 @@ Demo video of Bruce running on ESP32-C3 with a 0.96" OLED, posted by Imran Hasan
 | RF | CC1101 433 MHz |
 | Others | IR TX LED, buzzer, 3 buttons |
 
-## Wiring
-
-![Wiring diagram](images/wiring-diagram.webp)
-![Wiring diagram](images/wiring-diagram.jpg)
 
 
 
