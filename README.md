@@ -67,7 +67,7 @@ Demo video of Bruce running on ESP32-C3 with a 0.96" OLED, posted by Imran Hasan
 
 ## Wiring
 
-![Wiring diagram](images/wiring-diagram.webp)
+![Wiring diagram](images/17d6c496cdc04ca69f365d17f5a567f9.webp)
 
 ```text
 ESP32-C3 Super Mini — Easy Wiring
