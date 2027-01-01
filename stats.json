@@ -2,8 +2,24 @@
   "stars": 28,
   "forks": 2,
   "total_downloads": 120,
-  "updated_at": "2027-01-01T00:15:39Z",
+  "updated_at": "2027-01-01T14:36:53Z",
   "releases": [
+    {
+      "name": "Bruce ESP32-C3 v1.17 beta Latest",
+      "tag_name": "v1.17-beta-latest",
+      "published_at": "2027-01-01T14:36:46Z",
+      "prerelease": false,
+      "body": "Latest Bruce ESP32-C3 v1.17 Beta firmware.\n\nFlash firmware.bin at offset 0x0.\n\nESP32-C3 SuperMini + SSD1306 128x64 OLED.",
+      "assets": [
+        {
+          "name": "firmware.bin",
+          "id": 984200283,
+          "size": 4109664,
+          "download_count": 0,
+          "digest": "sha256:11f8160673d2a2155e5438c4c29a78e77ad5291977c4bdec0ec1ebb9a989031c"
+        }
+      ]
+    },
     {
       "name": "Bruce ESP32-C3 v1.17",
       "tag_name": "v1.17-esp32c3",
