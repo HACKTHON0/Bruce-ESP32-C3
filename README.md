@@ -89,7 +89,8 @@ Extra watch-style firmware for the same device — flash at offset **0x0** like 
 
 | File | Description |
 |---|---|
-| [`BrucOled-beta.bin`](BrucOled-beta.bin) | Latest Bruce firmware v1.17 Beta for ESP32-C3 with SSD1306 OLED |
+| [`firmware.bin`](firmware.bin) | **Latest** Bruce ESP32-C3 v1.17 Beta firmware for ESP32-C3 with SSD1306 OLED |
+| [`BrucOled-beta.bin`](BrucOled-beta.bin) | Old Bruce firmware (1.17 style) for ESP32-C3 with SSD1306 OLED |
 
 Note: `firmware.bin` is the latest v1.17 Beta build. Flash it at offset **0x0**.
 
