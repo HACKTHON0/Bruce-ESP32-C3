@@ -65,6 +65,93 @@ Demo video of Bruce running on ESP32-C3 with a 0.96" OLED, posted by Imran Hasan
 
 
 
+## Wiring
+
+![Wiring diagram](images/wiring-diagram.webp)
+
+```text
+ESP32-C3 Super Mini — Easy Wiring
+─────────────────────────────────
+
+OLED (0.96" SSD1306):
+  GND  -> GND
+  VCC  -> 3.3V
+  SCL  -> GPIO9
+  SDA  -> GPIO8
+
+Buttons (NO resistor needed):
+  UP   -> GPIO1  &  GND
+  OK   -> GPIO2  &  GND   (hold 0.7s = Back)
+  DOWN -> GPIO3  &  GND
+
+IR RX:
+  GND  -> GND
+  VCC  -> 3.3V
+  OUT  -> GPIO0
+
+IR TX (simple):
+  GPIO21 --[330Ω]--> IR LED (+)
+  IR LED (-)       -> GND
+
+IR TX (strong with 2N2222):
+  5V/VIN --[33Ω]---> IR LED (+)
+  IR LED (-)       -> Collector
+  GPIO21 --[330Ω]--> Base
+  GND              -> Emitter
+
+nRF24L01 (3.3V ONLY):
+  GND  -> GND
+  VCC  -> 3.3V (+ 10µF–100µF cap)
+  CE   -> GPIO10
+  CSN  -> GPIO7
+  SCK  -> GPIO4
+  MOSI -> GPIO6
+  MISO -> GPIO5
+  IRQ  -> empty
+
+CC1101 (3.3V ONLY):
+  GND  -> GND
+  VCC  -> 3.3V
+  GDO0 -> GPIO10
+  CSN  -> GPIO7
+  SCK  -> GPIO4
+  MOSI -> GPIO6
+  MISO -> GPIO5
+  GDO2 -> GPIO20 (optional)
+
+SD Card (SPI):
+  GND  -> GND
+  VCC  -> 3.3V
+  CS   -> GPIO20
+  SCK  -> GPIO4
+  MOSI -> GPIO6
+  MISO -> GPIO5
+
+PN532 / RC522 (SPI):
+  GND  -> GND
+  VCC  -> 3.3V (RC522: NOT 5V)
+  CS   -> GPIO7
+  SCK  -> GPIO4
+  MOSI -> GPIO6
+  MISO -> GPIO5
+
+PN532 (I2C):
+  GND  -> GND
+  VCC  -> 3.3V
+  SDA  -> GPIO8
+  SCL  -> GPIO9
+
+RF 433MHz (1-pin):
+  TX   -> GPIO10
+  RX   -> GPIO20
+  GND  -> GND
+
+GPS / UART / CH9329:
+  TX   -> GPIO20 (ESP RX)
+  RX   -> GPIO10 (ESP TX)
+  GND  -> GND
+```
+
 ## Controls
 
 - **Left / Right** — Navigate
