@@ -18,10 +18,10 @@ $$\color{red}\text{Из-за некоторых проблем в прошивк
   <a href="https://github.com/umtan234/Bruce-ESP32-C3/releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20Release-2ea44f?style=for-the-badge&logo=github" alt="Download Latest Release"></a>
 </p>
 
-<h1 align="center">Bruce — ESP32-C3</h1>
+<h1 align="center">Bruce ESP32-C3 v1.17 Beta — Latest</h1>
 
 <p align="center">
-  Bruce firmware (1.17 style) for ESP32-C3 with SSD1306 128×64 OLED.<br>
+  Latest Bruce firmware v1.17 Beta for ESP32-C3 with SSD1306 128×64 OLED.<br>
   Pure Bruce UI, boot animation and menu.
 </p>
 
@@ -73,12 +73,12 @@ Demo video of Bruce running on ESP32-C3 with a 0.96" OLED, posted by Imran Hasan
 
 ## Flashing
 
-Flash the single merged file `BrucOled-beta.bin` at offset **0x0**:
+Flash the latest single merged file [`firmware.bin`](firmware.bin) at offset **0x0**:
 
 **Flashing offset: `0x0`** — single file only, no separate bootloader/partitions files needed.
 
 ```bash
-nrflash write --chip esp32c3 '0x0000:BrucOled-beta.bin' --verify
+nrflash write --chip esp32c3 '0x0000:firmware.bin' --verify
 ```
 
 For web flashing, use the [Dănutz - DIY](https://danutz-diy.com/) tool.
@@ -89,9 +89,9 @@ Extra watch-style firmware for the same device — flash at offset **0x0** like 
 
 | File | Description |
 |---|---|
-| [`BrucOled-beta.bin`](BrucOled-beta.bin) | Bruce firmware (1.17 style) for ESP32-C3 with SSD1306 OLED |
+| [`BrucOled-beta.bin`](BrucOled-beta.bin) | Latest Bruce firmware v1.17 Beta for ESP32-C3 with SSD1306 OLED |
 
-Note: flippwacth-beta.bin was removed from the v1.17-esp32c3 release on Dec 2, 2026; only BrucOled-beta.bin remains.
+Note: `firmware.bin` is the latest v1.17 Beta build. Flash it at offset **0x0**.
 
 ---
 
