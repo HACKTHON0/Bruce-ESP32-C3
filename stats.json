@@ -1,8 +1,8 @@
 {
-  "stars": 28,
+  "stars": 27,
   "forks": 2,
-  "total_downloads": 123,
-  "updated_at": "2027-01-01T22:07:21Z",
+  "total_downloads": 126,
+  "updated_at": "2027-01-02T09:58:31Z",
   "releases": [
     {
       "name": "Bruce ESP32-C3 v1.17 beta Latest",
@@ -15,7 +15,7 @@
           "name": "firmware.bin",
           "id": 984200283,
           "size": 4109664,
-          "download_count": 2,
+          "download_count": 5,
           "digest": "sha256:11f8160673d2a2155e5438c4c29a78e77ad5291977c4bdec0ec1ebb9a989031c"
         }
       ]
